@@ -1,15 +1,17 @@
 * {
-    margin: 0px;
-    padding: 0px;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 
 body {
-  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-} 
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
 
 .navbar {
     display: flex;
+    flex-wrap: wrap;
     background-color: rgb(58, 171, 247);
     justify-content: space-between;
 
@@ -22,24 +24,28 @@ body {
 
 .inputtag {
     height: 33px;
-    width: 360px;
+    /* min-width: 200px; */
+    /* width: 360px; */
     border-radius: 3px;
     border: 1px solid white;
+    width: 100%;
+    max-width: 360px;
+    min-width: 300px;
 
 }
 
 .headerbuttons {
     display: flex;
     justify-content: flex-end;
-
+    /* flex-wrap: wrap; */
     width: 200px;
     padding: 20px;
     /* border: 2px solid black; */
     /* margin: 3px;
     margin-right: 10px;
-   
- 
     margin-top: 20px; */
+
+
 }
 
 /* .headerbutton2{
@@ -88,10 +94,23 @@ margin-top: 15px;
 
 .navbar2 {
     display: flex;
-    justify-content: space-around;
+    flex-wrap: wrap;
+    justify-content: center;
     /* border: 2px solid black; */
-    height: 70px;
+    /* height: 70px; */
 
+    max-width: 100%;
+    height: auto;
+    gap: 30px;
+    padding: 10px;
+
+
+}
+
+.navbar2 p {
+    margin-top: 5px;
+    font-size: 14px;
+    text-align: center;
 }
 
 
@@ -106,31 +125,43 @@ margin-top: 15px;
 
 .mainpiccontainer {
     /* border: 2px solid black; */
-    height: 350px;
+    /* min-height: 250px; */
     margin-top: 30px;
     margin-bottom: 20px;
+    max-width: 100%;
     width: 100%;
+    display: flex;
+    /* justify-content: center;
+    align-items: center; */
 
 }
 
 
 .mainpic {
-    width: 100%;
-    height: 330px;
+    height: auto;
     display: block;
+    width: 100%;
+    max-width: 100%;
+
+    /* min-width: 100%;
+    min-height: 230px; */
+
 
 }
 
 .itemssection {
     background-image: url(./mainpics/section-earbuds-bg-md.png);
     display: block;
-    height: 650px;
-    width: 100%;
+    /* height: 690px; */
+    /* width: 100%; */
     /* border: 3px solid black; */
     padding-top: 60px;
     padding-left: 20px;
-    display: block;
     margin-bottom: 50px;
+    max-width: 100%;
+    height: auto;
+    padding-bottom: 40px;
+
 
 
 }
@@ -202,6 +233,9 @@ margin-top: 15px;
 
 .item1img1 {
     margin-top: 20px;
+    max-width: 100%;
+    height: auto;
+    display: block;
 
 
 }
@@ -216,25 +250,31 @@ margin-top: 15px;
     height: 220px;
     margin-top: 30px;
     margin-bottom: 30px;
-    width: 100%;
+    /* width: 100%; */
+    max-width: 100%;
 }
 
 .mainpic2 {
-    height: 220px;
-    width: 100%;
+    /* height: 220px;
+    width: 100%; */
+    height: auto;
+    display: block;
+    /* width: 100%; */
+    max-width: 100%;
 }
 
 
 .itemssection2 {
     background-image: url(./mainpics/section-smart-watches-bg-md.png);
     display: block;
-    height: 650px;
+    min-height: 650px;
     width: 100%;
     /* border: 3px solid black; */
     padding-top: 60px;
     padding-left: 20px;
     display: block;
     margin-bottom: 50px;
+    padding-bottom: 30px;
 }
 
 /* #fce55e; */
@@ -244,6 +284,10 @@ margin-top: 15px;
     height: 260px;
     border: 2px solid #fce55e;
     background-color: #fce55e;
+    height: auto;
+    display: block;
+    width: 100%;
+    max-width: 100%;
 }
 
 .sortprizeheading {
@@ -279,7 +323,9 @@ margin-top: 15px;
 .sortbrandsbuttons {
     display: flex;
     margin: 30px;
-    justify-content: space-between;
+    justify-content: space-around;
+    flex-wrap: wrap;
+
 }
 
 
@@ -292,6 +338,7 @@ margin-top: 15px;
     width: 100px;
     border: 2px solid black;
     border-radius: 5px;
+    margin-bottom: 10px;
 }
 
 .sortbrandsimgcontainer:hover {
@@ -310,6 +357,11 @@ margin-top: 15px;
     margin-top: 50px;
     /* border: 2px solid black; */
     margin-bottom: 12px;
+    height: auto;
+    display: block;
+    width: 100%;
+    max-width: 100%;
+
 }
 
 .shopmoreheading {
@@ -320,12 +372,19 @@ margin-top: 15px;
 
 .shopmoreoptions {
     background-color: #f9dcff;
-    height: 200px;
+    /* height: 200px; */
     /* border: 2px solid black; */
     /* width: 100%; */
     display: flex;
     justify-content: center;
     align-items: center;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    flex-wrap: wrap;
+    /* padding-bottom: 40px;
+    padding-top: 40px; */
+    height: auto;
 
 }
 
@@ -334,7 +393,15 @@ margin-top: 15px;
     justify-content: center;
     /* border: 2px solid black; */
     height: 110px;
-    width: 700px;
+    /* width: 700px; */
+
+    width: 100%;
+    flex-wrap: wrap;
+    height: auto;
+
+    padding-bottom: 30px;
+    padding-top: 30px;
+
 
 }
 
@@ -354,6 +421,11 @@ margin-top: 15px;
     height: 70px;
     /* border: 2px solid black; */
     background-color: white;
+    height: auto;
+    display: block;
+    width: 100%;
+    max-width: 100%;
+
 }
 
 .shopmoreitemimg1img {
@@ -374,9 +446,14 @@ margin-top: 15px;
 
 .servicescontainer {
     /* border: 2px solid black; */
-    height: 150px;
+    /* height: 150px; */
     width: 100%;
     margin-bottom: 30px;
+    height: auto;
+    max-width: 100%;
+    display: block;
+    /* flex-wrap: wrap; */
+    padding-bottom: 15px;
 }
 
 .servicesitemcontainer {
@@ -388,6 +465,10 @@ margin-top: 15px;
     justify-content: space-between;
     margin-left: 20px;
     margin-right: 20px;
+    flex-wrap: wrap;
+    height: auto;
+    max-width: 100%;
+    padding-top: 10px;
 
 }
 
@@ -397,15 +478,17 @@ margin-top: 15px;
     width: 115px;
     justify-items: center;
 
+    height: auto;
+
 
 }
 
-.servicesbox2{
-      height: 110px;
+.servicesbox2 {
+    height: 110px;
     width: 115px;
     justify-items: center;
     margin-right: 20px;
-
+    height: auto;
 }
 
 .servicesbox1img {
@@ -421,7 +504,11 @@ margin-top: 15px;
     background-color: #55c2dd;
     display: flex;
     justify-content: space-between;
-
+    height: auto;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 100%;
+    padding-bottom: 10px;
 
 
 }
